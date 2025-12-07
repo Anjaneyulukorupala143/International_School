@@ -10,7 +10,9 @@ public class TestController {
 	
 	@GetMapping("/test")
 	public String test() {
-		return "Welcome to International School....";		
+		
+		return "Welcome to International_School";
+		
 	}
 
 }
